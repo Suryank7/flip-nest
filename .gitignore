@@ -40,3 +40,24 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+.env*.local
+
+# virtual environments
+env/
+venv/
+.venv/
+
+# local env files
+# already ignoring .env and .env*.local above; keep explicit patterns
+.env.local
+.env.*
+
+# IDE/editor folders
+.idea/
+.vscode/
+
+# build output
+dist/
+
